@@ -1,4 +1,4 @@
-<a href="https://nezalezhna.org.ua"><img src="images/nezalezhna-ua-1920x272.png" alt="Благодійний фонд «Незалежна»"></a>
+<a href="https://nezalezhna.org.ua"><img src="images/banner.jpg" alt="Благодійний фонд «Незалежна»"></a>
 
 # Сайт фонду «Незалежна»
 
