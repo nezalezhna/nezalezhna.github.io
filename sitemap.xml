@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://nezalezhna.org.ua/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://nezalezhna.org.ua/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nezalezhna.org.ua/en/"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://nezalezhna.org.ua/pl/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nezalezhna.org.ua/de/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://nezalezhna.org.ua/nl/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nezalezhna.org.ua/en/"/>
+    </url>
+    <url>
+        <loc>https://nezalezhna.org.ua/en/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://nezalezhna.org.ua/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nezalezhna.org.ua/en/"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://nezalezhna.org.ua/pl/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nezalezhna.org.ua/de/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://nezalezhna.org.ua/nl/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nezalezhna.org.ua/en/"/>
+    </url>
+    <url>
+        <loc>https://nezalezhna.org.ua/pl/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://nezalezhna.org.ua/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nezalezhna.org.ua/en/"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://nezalezhna.org.ua/pl/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nezalezhna.org.ua/de/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://nezalezhna.org.ua/nl/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nezalezhna.org.ua/en/"/>
+    </url>
+    <url>
+        <loc>https://nezalezhna.org.ua/de/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://nezalezhna.org.ua/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nezalezhna.org.ua/en/"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://nezalezhna.org.ua/pl/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nezalezhna.org.ua/de/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://nezalezhna.org.ua/nl/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nezalezhna.org.ua/en/"/>
+    </url>
+    <url>
+        <loc>https://nezalezhna.org.ua/nl/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://nezalezhna.org.ua/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nezalezhna.org.ua/en/"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://nezalezhna.org.ua/pl/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nezalezhna.org.ua/de/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://nezalezhna.org.ua/nl/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nezalezhna.org.ua/en/"/>
+    </url>
+</urlset>
